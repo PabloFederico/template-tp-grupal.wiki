@@ -4,4 +4,5 @@ SERVER: hay que llamar desde la carpeta de  builds/classes/main correr: java ar.
 
 CLIENTE: se llama de la misma manera,desde otra consola, por ahora con 2 parametros (cambiar de acuerdo a los requerimientos del tp): localhost portnumber. Ej: java ar.fiuba.tdd.tp.CLient localhost 4444
 
+pd: primero ejecutar el server dps el cliente
 
