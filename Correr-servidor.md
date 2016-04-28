@@ -1,6 +1,4 @@
-#Template-tp-grupal
-
-##Correr Servidor
+#Correr Servidor
 
 Para correr el servidor realice los siguientes pasos:
 
