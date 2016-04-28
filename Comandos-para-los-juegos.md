@@ -28,3 +28,10 @@
 * What can i do with key?
 * exit game
 
+
+###Lista de comandos para TowerOfHanoi
+
+* check top stack [numero de stack]
+* move top stack [numero de stack origen] stack [numero destack destino]
+* What can i do with [numero de stack]?
+* exit game
