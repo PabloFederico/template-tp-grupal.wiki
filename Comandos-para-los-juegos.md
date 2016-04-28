@@ -65,7 +65,7 @@
 * What can i do with col?
 * exit game
 
-###Lista de comandos para TrasureHunt
+###Lista de comandos para TreasureHunt
 
 * look around
 * open door1
