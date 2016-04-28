@@ -5,6 +5,7 @@
 * look around
 * pick stick
 * What can i do with stick?
+* help pickstick
 * exit game
 
 ###Lista de comandos para OpenDoor
@@ -14,6 +15,7 @@
 * open door
 * What can i do with key?
 * What can i do with door?
+* help opendoor
 * exit game
 
 ###Lista de comandos para OpenDoor2
@@ -26,6 +28,7 @@
 * What can i do with door?
 * What can i do with box?
 * What can i do with key?
+* help opendoor2
 * exit game
 
 
@@ -34,6 +37,7 @@
 * check top stack [numero de stack]
 * move top stack [numero de stack origen] stack [numero destack destino]
 * What can i do with [numero de stack]?
+* help towerofhanoi
 * exit game
 
 ###Lista de comandos para CursedObject
@@ -47,6 +51,7 @@
 * What can i do with door1?
 * What can i do with door2?
 * What can i do with key?
+* help cursedobject
 * exit game
 
 ###Lista de comandos para WolfSheepCol
@@ -63,6 +68,7 @@
 * What can i do with wolf?
 * What can i do with sheep?
 * What can i do with col?
+* help wolfsheepcol
 * exit game
 
 ###Lista de comandos para TreasureHunt
@@ -84,4 +90,5 @@
 * What can i do with door3?
 * What can i do with door4?
 * What can i do with key?
+* help treasureHunt
 * exit game
