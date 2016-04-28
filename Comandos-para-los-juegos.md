@@ -74,7 +74,11 @@
 * open door4
 * open box
 * open wardrobe
+* open oddlookingbox
 * pick key
+* pick key2
+* pick antidoto
+* pick treasure
 * What can i do with door1?
 * What can i do with door2?
 * What can i do with door3?
