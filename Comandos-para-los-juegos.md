@@ -49,3 +49,21 @@
 * What can i do with key?
 * What can i do with key?
 * exit game
+
+###Lista de comandos para WolfSheepCol
+
+* look around
+* take wolf
+* leave wolf
+* take sheep
+* take sheep
+* take col
+* leave col
+* cross south-shore
+* cross north-shore
+* What can i do with wolf?
+* What can i do with sheep?
+* What can i do with col?
+* exit game
+
+###Lista de comandos para WolfSheepCol
