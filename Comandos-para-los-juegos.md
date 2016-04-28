@@ -35,3 +35,17 @@
 * move top stack [numero de stack origen] stack [numero destack destino]
 * What can i do with [numero de stack]?
 * exit game
+
+###Lista de comandos para CursedObject
+
+* look around
+* open door1
+* open door2
+* pick key
+* Talk to thief 'Hello'
+* Talk to thief 'Bye'
+* What can i do with door1?
+* What can i do with door2?
+* What can i do with key?
+* What can i do with key?
+* exit game
