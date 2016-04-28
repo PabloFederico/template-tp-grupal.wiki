@@ -75,6 +75,9 @@
 * open box
 * open wardrobe
 * open oddlookingbox
+* close box
+* close wardrobe
+* close oddlookingbox
 * pick key
 * pick key2
 * pick antidoto
