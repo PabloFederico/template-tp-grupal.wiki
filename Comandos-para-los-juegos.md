@@ -47,7 +47,6 @@
 * What can i do with door1?
 * What can i do with door2?
 * What can i do with key?
-* What can i do with key?
 * exit game
 
 ###Lista de comandos para WolfSheepCol
@@ -66,4 +65,19 @@
 * What can i do with col?
 * exit game
 
-###Lista de comandos para WolfSheepCol
+###Lista de comandos para TrasureHunt
+
+* look around
+* open door1
+* open door2
+* open door3
+* open door4
+* open box
+* open wardrobe
+* pick key
+* What can i do with door1?
+* What can i do with door2?
+* What can i do with door3?
+* What can i do with door4?
+* What can i do with key?
+* exit game
