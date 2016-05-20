@@ -5,6 +5,10 @@ _Nos gustaría que se pudiera modelar el paso del tiempo, para que luego de un t
 Cada vez que se ejecuta un comando se podría adelantar el tiempo una cantidad fija o un valor determinado según el juego y tener unos comandos del estilo background que se ejecuten según el tiempo antes de iniciar un nuevo turno.
 
 Si el tiempo se maneja en tiempo real se podria revisar la hora del sistema entre cada comando ejecutado y realizar lo mismo.
+
+
+***
+
  
 _Nos gustaría que se pudiera dar movimiento random entre habitaciones a otros objetos en el juego, por ejemplo que el bibliotecario pueda salir a buscarnos, pasando de habitación en habitación cada tanto tiempo_
 
