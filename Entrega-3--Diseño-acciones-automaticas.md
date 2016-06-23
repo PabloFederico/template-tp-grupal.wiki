@@ -10,7 +10,7 @@ Para resolver este problema planteamos el siguiente diseño:
 
 
 ###Descripción de las clases:
-Clock: maneja la hora, se le puede setear un horario en el pasado o futuro.
-Job: maneja el codigo a ejecutar cada X tiempo, es decir que tiene la logica a ejecutar cuando haya transcurrido el tiempo necesario (Ejemplo: que el bibliotecario se despierte a los 2 minutos). Internamente utiliza una instancia de la clase Clock para chequear si ya paso el tiempo necesario desde la ultima ejecucion.
-Scheduler: maneja la logica de estar corriendo todo el tiempo y lanzar la ejecucion de los jobs cuando sea el momento correcto. Es un Thread con un while true que lo que hace es chequear la hora del clock y si paso 1 minuto itera la lista de jobs que tiene asociada y cada uno de ellos se fija si es su momento de correr (ya que algunos corren cada 2 o 4 minutos) y en caso positivo lo ejecuta.
+####Clock: maneja la hora, se le puede setear un horario en el pasado o futuro.
+####Job: maneja el codigo a ejecutar cada X tiempo, es decir que tiene la logica a ejecutar cuando haya transcurrido el tiempo necesario (Ejemplo: que el bibliotecario se despierte a los 2 minutos). Internamente utiliza una instancia de la clase Clock para chequear si ya paso el tiempo necesario desde la ultima ejecucion.
+####Scheduler: maneja la logica de estar corriendo todo el tiempo y lanzar la ejecucion de los jobs cuando sea el momento correcto. Es un Thread con un while true que lo que hace es chequear la hora del clock y si paso 1 minuto itera la lista de jobs que tiene asociada y cada uno de ellos se fija si es su momento de correr (ya que algunos corren cada 2 o 4 minutos) y en caso positivo lo ejecuta.
 De esta manera modelamos dicho requerimiento y resolvimos el problema a la hora de testearlo ya que estamos encapsulando la hora que utilizan tanto el Job como el Scheduler para decidir si tienen que ejecutarse
