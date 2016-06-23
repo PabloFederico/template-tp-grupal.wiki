@@ -6,7 +6,7 @@ Originalmente teníamos una implementación que utilizaba la clase Timer la cual
 ##Version actual
 Para resolver este problema planteamos el siguiente diseño:
 
-![](https://drive.google.com/file/d/0B6zkL617zhx-UGJnSkl6aVlMV0k/view?usp=sharing)
+![](https://drive.google.com/file/d/0B6zkL617zhx-UGJnSkl6aVlMV0k/view)
 
 
 ###Descripción de las clases:
