@@ -1,4 +1,4 @@
-#Diseño de solucion para eventos que suceden cada X tiempo:
+#Diseño de solución para eventos que suceden cada X tiempo:
 
 ##Version inicial
 Originalmente teníamos una implementación que utilizaba la clase Timer la cual ya provee el método schedule que resuelve el problema de ejecuciones periódicas. De todas maneras dicha solución nos traía problemas a la hora de testear las acciones croneadas porque no podíamos simular el paso del tiempo. 
