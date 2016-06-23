@@ -6,7 +6,7 @@ Originalmente teníamos una implementación que utilizaba la clase Timer la cual
 ##Version actual
 Para resolver este problema planteamos el siguiente diseño:
 
-![](https://drive.google.com/file/d/0B6zkL617zhx-UGJnSkl6aVlMV0k/view)
+![](https://raw.githubusercontent.com/PabloFederico/template-tp-grupal/master/images/diagrama.png)
 
 
 ###Descripción de las clases:
