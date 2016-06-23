@@ -20,3 +20,13 @@ El engine permite agregar o remover jugadores en cualquier momento del juego. Al
 Este Container perteneciente al jugador siempre tendra un identificador del formato "player [ID]" y permenacerá en el juego, hasta que el jugador se retire. Al ser un Container, esto posibilita que los jugadores interactuen entre ellos de la misma forma que lo harían con objetos del juego, por ejemplo, al ejecutar el comando _look arround_, se listan todos los jugadores y objetos presentes en esa ubicacion.
 
 Finalmente, es posible limitar la cantidad de jugadores que pueden estar jugando consecutivamente, si se desea que el juego sea singleplayer, basta con poner a un jugador como maximo.
+
+### Eventos automáticos temporalizados
+
+[Documentacion eventos automaticos] (https://github.com/PabloFederico/template-tp-grupal/wiki/Entrega-3--Dise%C3%B1o-acciones-automaticas)
+
+---
+
+# Server
+
+El server cuenta con un thread principal el cual espera el input del administrador para la carga o descarga de juegos. Al cargarse un juego ingresando _load game X_, se crea un nuevo GameThread para ese juego. Este GameThread, escucha y acepta en un puerto determinado connecciones entrantes de los clientes. Al conectarse un cliente, se crea un PlayerConnection con un id único y se agrega un nuevo personaje al juego. Este PlayerConnection se utiliza para el envio y recepcion de mensajes con ese único cliente y una vez terminada la conección, se destruye.
